@@ -1,0 +1,19 @@
+[project]
+name = "le-distributeur"
+version = "0.1.0"
+description = "Agent 'le distributeur': index Drive des documents et liens de distribution (Mistral Agents SDK)."
+requires-python = ">=3.12"
+dependencies = [
+    "mistralai-agents>=1.2.1,<1.3",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+]
+
+[tool.mistralai.agents]
+entrypoint = "main:agent"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
