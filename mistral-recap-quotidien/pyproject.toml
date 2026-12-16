@@ -1,0 +1,18 @@
+[project]
+name = "recap-quotidien"
+version = "0.1.0"
+description = "Recap quotidien des projets, agents et taches (GitHub, Notion, Gmail, Google Calendar)."
+requires-python = ">=3.12"
+dependencies = [
+    "mistralai>=3.6.0",
+    "mistralai-workflows[mistralai]>=4.0.0",
+    "pydantic>=2.14.1",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
